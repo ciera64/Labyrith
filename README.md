@@ -1,0 +1,1 @@
+Game ini adalah proyek Labyrinth yang dikembangkan menggunakan Python dan module Pygame di VS Code, di mana pemain harus menavigasi labirin sambil menghindari musuh yang mengejar secara otomatis. Proyek ini berfokus pada implementasi logika pathfinding sederhana, sistem deteksi tabrakan dinding, dan mekanisme survival untuk mencapai titik keluar.
